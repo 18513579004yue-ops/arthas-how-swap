@@ -1,4 +1,4 @@
-package org.jetbrains.plugins.template
+package com.github.18513579004yueops.arthashowswap
 
 import com.intellij.DynamicBundle
 import org.jetbrains.annotations.NonNls
